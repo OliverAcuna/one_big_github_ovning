@@ -1,9 +1,11 @@
-
+import os #Lägger till import OS här
+import numpy as np #Importerar numpy här
+from dotenv import load_dotenv
 
 load_dotenv()
-def random_number_generator()
+def random_number_generator(): #Lägger till kolon här
     secret = os.getenv('SUPER_SECRET_PHRASE')
-    if secret = '1up':
+    if secret == '1up': #Lägger till dubbelt == här 
         print(np.random.randint(1, 101))
     else:
         print("Access denied: invalid or missing secret phrase.")
